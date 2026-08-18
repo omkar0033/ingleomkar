@@ -74,6 +74,19 @@ A web-based online voting system.
 - Login functionality
 - Vote casting system
 
+### 📊 Student Performance Analysis
+
+A Python-based data analysis project that analyzes student marks and identifies useful performance insights.
+
+**Technologies:** Python, Pandas, Matplotlib, CSV
+
+- Calculates average, highest and lowest marks
+- Identifies the top-performing student
+- Uses Pandas for data analysis
+- Uses Matplotlib for data visualization
+
+**Repository:** [Student Performance Analysis](https://github.com/omkar0033/student-performance-analysis)
+
 ---
 
 ## 🏆 Achievements
